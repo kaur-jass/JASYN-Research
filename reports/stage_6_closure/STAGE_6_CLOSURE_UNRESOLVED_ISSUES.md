@@ -1,0 +1,14 @@
+# Stage 6 Closure — Unresolved Issues Register
+
+| ID | Severity | Original Issue | Closure Disposition | Remaining Implication |
+| --- | --- | --- | --- | --- |
+| **`ISS-601`** | ~~Medium~~ | `NM-01=30`, `NM-02=100`, `NM-03=100` below prereg targets | **RESOLVED (`PASS`)** — C11 kernels completed `NM-01=1,000` (`R-hat=0.9991`, `ESS=582.8`), `NM-02=500`, `NM-03=1,000` (`R-hat=1.0005`, `ESS=965.0`) | None; full prereg targets met and converged. |
+| **`ISS-602`** | ~~Low~~ | `H-CG-03` `log1p_total_activity` PH fail (`p=0.0019`) | **QUALIFIED / RESOLVED** — Stable across all `8` specs (`HR=0.8645–0.9212`); top-1% exclusion resolves active-month PH (`p=0.488`) | Report original model alongside stratified & tenure-span models in manuscripts. |
+| **`ISS-603`** | Medium | `H-F-01` `<60s` co-action burst exclusion on SQLite | **OPEN (Carry-forward)** — Raw timestamps confirmed recoverable from `.jsonl.zst` (as shown in Oct audit), not yet applied to full `H-CG-01..04` | Optional publication-stage sensitivity over raw comment timestamps. |
+| **`ISS-604`** | High (Interpretive) | `m/general` hub dominance & top-1% concentration | **QUANTIFIED / QUALIFIED** — Excl. `m/general` pushes cross-comm share `50.42% → 87.89%` (`Q: 0.0035 → 0.1089`); excl. top-1% cuts `Sep→Oct` retention `26.58% → 9.92%` | **`H-CG-02` must NOT be reported as broad modular locality; `H-CG-04` must disclose top-1% concentration.** |
+| **`ISS-605`** | Low | `ruff check` style-only items | **OPEN (Carry-forward)** — Zero correctness impact (`mypy --strict` verified separately) | Formatting maintenance pass. |
+| **`ISS-606`** *(new)* | ~~Low~~ | `H-CG-01` prose ambiguity (`0.00030` vs `0.00060`) | **RESOLVED (`PASS`)** — Reconciled as single-metric perm `p` vs Bonferroni-2 combined `p` (`3/10,001 × 2 = 0.00059994`) | Guarded by regression test. |
+| **`ISS-607`** *(new)* | ~~Medium~~ | `5,226` Oct 28 boundary-spanning SQLite rows | **RESOLVED (`FULLY_RESOLVED`)** — All `9` comment archives streamed (`cov=1.000000`, `diff=0`); unweighted Oct & `H-CG-04` unchanged (`Δ=0.0000 pp`) | Weighted `w>=2` / `w>=5` `Sep→Oct` shifted `-0.065 pp` / `-0.148 pp`. |
+| **`ISS-502`** | Medium | MBC-20 `op:"link"` (`7,722` payloads) official spec | **BLOCKED (Offline)** — Direct `mbc20.xyz/skill.md` unavailable offline; secondary refs noted; parser `v1.0.0` preserved | Retrieve official spec directly in internet-enabled session before locking `v1.1.0`. |
+| **`ISS-504`** | High (Gate) | Programme A human annotation (`0 / 400`) | **BLOCKED (Human Review)** — Dual blank byte-identical blinded copies prepared + validator tested; **`0 / 400` labeled** | Programme A confirmatory analysis strictly **NO-GO**. |
+| **`ISS-401 / ISS-404`** | Info | 10 raw PDF downloads / `Zerhoudi` spelling | **OPEN (Carry-forward)** | Resolve outside offline sandbox before final publication. |

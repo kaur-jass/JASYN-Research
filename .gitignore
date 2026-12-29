@@ -1,0 +1,52 @@
+# Python environments & caches
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Read-only historical research corpus (never commit)
+data/
+
+# Runtime generated outputs & checkpoints
+outputs/derived/
+outputs/logs/
+outputs/provenance/
+outputs/data_audit/
+
+# Local scratch
+scratch/
+
+# All generated research outputs - review before selective publication
+outputs/
+
+# Sensitive research and reviewer materials
+*reviewer*
+*adjudication*
+*unblinding*
+*checkpoint*
+*backup*
+
+# Databases and local credentials
+*.sqlite*
+*.db*
+*.pem
+*.key
+.env
+.env.*
+
+# Compiled binaries and Python artifacts
+*.dll
+*.pyc
+__pycache__/
+
+# Local project inventory
+tree.txt
+
+# Local inventory reports may expose protected file paths
+reports/project_discovery/PROJECT_FILE_INVENTORY.csv
+reports/project_discovery/PROJECT_INVENTORY.md
